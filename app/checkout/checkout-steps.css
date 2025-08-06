@@ -1,0 +1,93 @@
+/* Checkout Steps Styling */
+.checkout-steps__item.completed {
+  opacity: 0.7;
+}
+
+.checkout-steps__item.completed .checkout-steps__item-number {
+  background-color: #28a745;
+  color: white;
+}
+
+.checkout-steps__item.active {
+  opacity: 1 !important;
+  font-weight: bold;
+}
+
+.checkout-steps__item.active .checkout-steps__item-number {
+  background-color: #007bff !important;
+  color: white !important;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+.checkout-steps__item.active .checkout-steps__item-title {
+  color: #007bff;
+}
+
+.checkout-steps__item:hover {
+  opacity: 0.8;
+}
+
+.shopping-cart__item {
+  transition: all 0.3s ease;
+}
+
+.shopping-cart__item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quantity-controls button {
+  transition: all 0.2s ease;
+}
+
+.quantity-controls button:hover {
+  transform: scale(1.05);
+}
+
+.success-icon svg {
+  animation: successPulse 1.5s ease-in-out;
+}
+
+@keyframes successPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.order-confirmation-step {
+  animation: slideInUp 0.5s ease-out;
+}
+
+@keyframes slideInUp {
+  0% {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Highlight confirmation step when active */
+.checkout-steps__item:nth-child(3).active .checkout-steps__item-number {
+  background-color: #28a745 !important;
+  animation: confirmationGlow 2s ease-in-out;
+}
+
+@keyframes confirmationGlow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(40, 167, 69, 0.6);
+  }
+}

@@ -1,0 +1,217 @@
+/* Waggy Theme Global Styles */
+
+/* CSS Variables */
+:root {
+  --waggy-primary: #9333EA;
+  --waggy-secondary: #EC4899;
+  --waggy-accent: #F59E0B;
+  --waggy-success: #10B981;
+  --waggy-warning: #F59E0B;
+  --waggy-danger: #EF4444;
+  --waggy-light: #F8FAFC;
+  --waggy-dark: #1E293B;
+  --waggy-white: #FFFFFF;
+  --waggy-gray-100: #F1F5F9;
+  --waggy-gray-200: #E2E8F0;
+  --waggy-gray-300: #CBD5E1;
+  --waggy-gray-400: #94A3B8;
+  --waggy-gray-500: #64748B;
+  --waggy-gray-600: #475569;
+  --waggy-gray-700: #334155;
+  --waggy-gray-800: #1E293B;
+  --waggy-gray-900: #0F172A;
+  
+  /* Typography */
+  --waggy-font-family: 'Montserrat', sans-serif;
+  
+  /* Spacing */
+  --waggy-spacing-xs: 0.25rem;
+  --waggy-spacing-sm: 0.5rem;
+  --waggy-spacing-md: 1rem;
+  --waggy-spacing-lg: 1.5rem;
+  --waggy-spacing-xl: 2rem;
+  --waggy-spacing-2xl: 3rem;
+  --waggy-spacing-3xl: 4rem;
+  
+  /* Border Radius */
+  --waggy-border-radius-sm: 0.25rem;
+  --waggy-border-radius-md: 0.5rem;
+  --waggy-border-radius-lg: 1rem;
+  --waggy-border-radius-xl: 1.5rem;
+  
+  /* Shadows */
+  --waggy-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --waggy-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --waggy-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --waggy-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --waggy-transition-fast: 0.15s ease-in-out;
+  --waggy-transition-normal: 0.3s ease-in-out;
+  --waggy-transition-slow: 0.5s ease-in-out;
+}
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--waggy-font-family);
+  line-height: 1.6;
+  color: var(--waggy-gray-800);
+  background-color: var(--waggy-white);
+  overflow-x: hidden;
+}
+
+/* Preloader */
+.preloader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--waggy-primary) 0%, var(--waggy-secondary) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+.preloader .spinner-border {
+  width: 3rem;
+  height: 3rem;
+  border-width: 0.25em;
+}
+
+/* Skip Link for Accessibility */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #9333EA;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  border-radius: 4px;
+  z-index: 10000;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 6px;
+}
+
+/* Waggy Theme Custom Variables */
+:root {
+  --waggy-primary: #9333EA;
+  --waggy-secondary: #EC4899;
+  --waggy-accent: #F59E0B;
+  --waggy-success: #10B981;
+  --waggy-warning: #F59E0B;
+  --waggy-danger: #EF4444;
+  --waggy-info: #3B82F6;
+  --waggy-light: #F8FAFC;
+  --waggy-dark: #1E293B;
+  --waggy-white: #FFFFFF;
+  --waggy-gray-100: #F1F5F9;
+  --waggy-gray-200: #E2E8F0;
+  --waggy-gray-300: #CBD5E1;
+  --waggy-gray-400: #94A3B8;
+  --waggy-gray-500: #64748B;
+  --waggy-gray-600: #475569;
+  --waggy-gray-700: #334155;
+  --waggy-gray-800: #1E293B;
+  --waggy-gray-900: #0F172A;
+  
+  /* Typography */
+  --waggy-font-family-primary: 'Montserrat', sans-serif;
+  --waggy-font-family-secondary: 'Chilanka', cursive;
+  
+  /* Spacing */
+  --waggy-spacing-xs: 0.25rem;
+  --waggy-spacing-sm: 0.5rem;
+  --waggy-spacing-md: 1rem;
+  --waggy-spacing-lg: 1.5rem;
+  --waggy-spacing-xl: 2rem;
+  --waggy-spacing-2xl: 3rem;
+  --waggy-spacing-3xl: 4rem;
+  
+  /* Border Radius */
+  --waggy-border-radius-sm: 0.25rem;
+  --waggy-border-radius-md: 0.5rem;
+  --waggy-border-radius-lg: 1rem;
+  --waggy-border-radius-xl: 1.5rem;
+  
+  /* Shadows */
+}
+  border-width: 0.25em;
+}
+
+/* Skip Link for Accessibility */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 6px;
+  background: #9333EA;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  border-radius: 4px;
+  z-index: 10000;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 6px;
+}
+
+/* Waggy Theme Custom Variables */
+:root {
+  --waggy-primary: #9333EA;
+  --waggy-secondary: #EC4899;
+  --waggy-accent: #F59E0B;
+  --waggy-success: #10B981;
+  --waggy-warning: #F59E0B;
+  --waggy-danger: #EF4444;
+  --waggy-info: #3B82F6;
+  --waggy-light: #F8FAFC;
+  --waggy-dark: #1E293B;
+  --waggy-white: #FFFFFF;
+  --waggy-gray-100: #F1F5F9;
+  --waggy-gray-200: #E2E8F0;
+  --waggy-gray-300: #CBD5E1;
+  --waggy-gray-400: #94A3B8;
+  --waggy-gray-500: #64748B;
+  --waggy-gray-600: #475569;
+  --waggy-gray-700: #334155;
+  --waggy-gray-800: #1E293B;
+  --waggy-gray-900: #0F172A;
+  
+  /* Typography */
+  --waggy-font-family-primary: 'Montserrat', sans-serif;
+  --waggy-font-family-secondary: 'Chilanka', cursive;
+  
+  /* Spacing */
+  --waggy-spacing-xs: 0.25rem;
+  --waggy-spacing-sm: 0.5rem;
+  --waggy-spacing-md: 1rem;
+  --waggy-spacing-lg: 1.5rem;
+  --waggy-spacing-xl: 2rem;
+  --waggy-spacing-2xl: 3rem;
+  --waggy-spacing-3xl: 4rem;
+  
+  /* Border Radius */
+  --waggy-border-radius-sm: 0.25rem;
+  --waggy-border-radius-md: 0.5rem;
+  --waggy-border-radius-lg: 1rem;
+  --waggy-border-radius-xl: 1.5rem;
+  
+  /* Shadows */
+}
+
+
+
